@@ -10,14 +10,14 @@ defineProps<AppSidebarHeaderProps>()
 </script>
 
 <template>
-  <SidebarHeader class="px-5 py-8">
-    <RouterLink to="/" class="inline-flex items-center gap-3">
+  <SidebarHeader class="px-5 py-7">
+    <RouterLink to="/" class="inline-flex items-center gap-2.5">
       <img
         src="/icon-peruri.png"
         alt="PitaCukai"
-        width="32"
-        height="32"
-        class="size-8 object-contain"
+        width="58"
+        height="44"
+        class="h-11 w-auto shrink-0 object-contain"
       />
       <span
         v-if="showContent"

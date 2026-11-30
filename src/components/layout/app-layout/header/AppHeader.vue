@@ -36,13 +36,17 @@ const toggleApplicationMenu = () => {
         </Button>
 
         <RouterLink to="/" class="inline-flex items-center gap-2 xl:hidden">
-          <img
-            width="32"
-            height="32"
-            src="/icon-peruri.png"
-            alt="PitaCukai"
-            class="size-8 object-contain"
-          />
+          <span
+            class="inline-flex h-9 w-11 items-center justify-center rounded-lg bg-brand-700 px-1 dark:bg-brand-800"
+          >
+            <img
+              width="40"
+              height="30"
+              src="/icon-peruri.png"
+              alt="PitaCukai"
+              class="h-7 w-auto object-contain"
+            />
+          </span>
           <span class="text-lg font-bold text-gray-900 dark:text-white">PitaCukai</span>
         </RouterLink>
 
